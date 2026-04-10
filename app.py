@@ -288,9 +288,3 @@ df.to_excel('heart_dataset.xlsx', index=False)
 #     else:
 # 
 #         st.error("ملف heart.csv غير موجود في المشروع.")
-
-!streamlit run app.py &>/dev/null &
-!npx localtunnel --port 8501
-
-import requests
-print(requests.get("https://api.ipify.org").text)
