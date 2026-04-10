@@ -13,9 +13,7 @@ import matplotlib.pyplot as plt
 from sklearn.tree import DecisionTreeClassifier
 import seaborn as sns
 
-!gdown --id 1Tz6AVXNTgTK0NfxWP5b-l9qiaZpap7Cp
 df=pd.read_csv('heart.csv')
-
 df.shape
 
 df.columns
